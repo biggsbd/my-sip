@@ -1,7 +1,7 @@
 {
-  "versionCode": 42,
-  "versionName": "1.0.18",
-  "url": "https://github.com/biggsbd/my-sip/releases/latest/download/my-sip-v1.0.18.apk",
-  "sha256": "7813d350988032761f938bd8d0476b3a949135217e9f62a24b9e12b1304040b2",
-  "notes": "Slide to answer or reject, connected tick, call details sheet animation, round key press, settings cleanup."
+  "versionCode": 43,
+  "versionName": "1.0.19",
+  "url": "https://github.com/biggsbd/my-sip/releases/latest/download/my-sip-v1.0.19.apk",
+  "sha256": "f2a753bb7fa686367d5a09fcaee0900038cfce189320108501f9a1e4bb40f167",
+  "notes": "Free numbers now show Free call after the call, paid numbers show the real rate cost."
 }
