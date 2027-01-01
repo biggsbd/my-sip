@@ -3,6 +3,7 @@ on:
   push:
     paths:
       - ".github/workflows/release.yml"
+      - "release-trigger.txt"
 permissions:
   contents: write
 jobs:
@@ -13,30 +14,35 @@ jobs:
       - name: Build APK from chunks
         run: |
           cat chunks/part-* | base64 -d > my-sip.apk
-          echo "6f75199cb4b009bced31d90ecbdb76d43ac8e278c8f9a839d0feb43a6d5e6d19  my-sip.apk" | sha256sum -c -
+          python3 - << 'PY'
+          import json, hashlib, shutil
+          rel = json.load(open("release.json"))
+          data = open("my-sip.apk", "rb").read()
+          digest = hashlib.sha256(data).hexdigest()
+          assert digest == rel["sha256"], (digest, rel["sha256"])
+          shutil.copyfile("release.json", "version.json")
+          open("release-tag.txt", "w").write("v" + rel["versionName"])
+          open("release-title.txt", "w").write("My SIP " + rel["versionName"])
+          open("release-notes.txt", "w").write(rel["notes"])
+          print("OK", rel["versionName"], len(data), digest)
+          PY
           ls -lh my-sip.apk
-          cat > version.json << 'JSON'
-          {
-            "versionCode": 32,
-            "versionName": "1.0.8",
-            "url": "https://github.com/biggsbd/my-sip/releases/latest/download/my-sip.apk",
-            "sha256": "6f75199cb4b009bced31d90ecbdb76d43ac8e278c8f9a839d0feb43a6d5e6d19",
-            "notes": "Call recordings player: playing recording expands with seek bar, -10s/+10s. Balance auto update, exact talk time, proximity sensor fix."
-          }
-          JSON
-      - name: Publish release v1.0.8
+      - name: Publish release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if gh release view v1.0.8 >/dev/null 2>&1; then
-            gh release upload v1.0.8 my-sip.apk version.json --clobber
+          TAG="$(cat release-tag.txt)"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" my-sip.apk version.json --clobber
           else
-            gh release create v1.0.8 my-sip.apk version.json --title "My SIP 1.0.8" --notes "Call recordings player: playing recording expands with seek bar, -10s/+10s. Balance auto update, exact talk time, proximity sensor fix."
+            gh release create "$TAG" my-sip.apk version.json --title "$(cat release-title.txt)" --notes "$(cat release-notes.txt)"
           fi
-      - name: Remove release data chunks
+      - name: Publish version.json and remove release data
         run: |
           git config user.name "My SIP"
           git config user.email "noreply@github.com"
           git rm -r --quiet chunks
-          git commit -m "Remove 1.0.8 release data"
+          git rm --quiet release.json release-trigger.txt
+          git add version.json
+          git commit -m "Publish $(cat release-title.txt)"
           git push
