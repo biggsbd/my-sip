@@ -1,0 +1,7 @@
+{
+  "versionCode": 32,
+  "versionName": "1.0.8",
+  "url": "https://github.com/biggsbd/my-sip/releases/latest/download/my-sip.apk",
+  "sha256": "6f75199cb4b009bced31d90ecbdb76d43ac8e278c8f9a839d0feb43a6d5e6d19",
+  "notes": "Call recordings player: playing recording expands with seek bar, -10s/+10s. Balance auto update, exact talk time, proximity sensor fix."
+}
