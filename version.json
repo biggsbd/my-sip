@@ -1,7 +1,7 @@
 {
-  "versionCode": 43,
-  "versionName": "1.0.19",
-  "url": "https://github.com/biggsbd/my-sip/releases/latest/download/my-sip-v1.0.19.apk",
-  "sha256": "f2a753bb7fa686367d5a09fcaee0900038cfce189320108501f9a1e4bb40f167",
-  "notes": "Free numbers now show Free call after the call, paid numbers show the real rate cost."
+  "versionCode": 44,
+  "versionName": "1.0.20",
+  "url": "https://github.com/biggsbd/my-sip/releases/latest/download/my-sip-v1.0.20.apk",
+  "sha256": "12acc4f49bde943cb5dbcfa6995be5631a66706593d61d4b26aa23695a28b7cc",
+  "notes": "New Account page with Today and This month talk, paid, free and cost. Select and delete recents and recordings. Edit the number in the middle, copy and paste. Theme change keeps your place."
 }
