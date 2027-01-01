@@ -1,7 +1,0 @@
-{
-  "versionCode": 45,
-  "versionName": "1.0.21",
-  "url": "https://github.com/biggsbd/my-sip/releases/latest/download/my-sip-v1.0.21.apk",
-  "sha256": "93ee6f22831a8da9731fbbb471784164b74af69ca9c5273c0a156599a01ce8b4",
-  "notes": "Account stats now come from online records. My number at the top, tap to copy. Cleaner Account page and smoother call details sheet."
-}
