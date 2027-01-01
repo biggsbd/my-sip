@@ -1,0 +1,7 @@
+{
+  "versionCode": 46,
+  "versionName": "1.0.22",
+  "url": "https://github.com/biggsbd/my-sip/releases/latest/download/my-sip-v1.0.22.apk",
+  "sha256": "e62df54e1ee028a519ab60191f47b7fbfdaf3819569304e92fb7b833759d1131",
+  "notes": "Fixed Account talk and cost stats. Refresh button on Account. No keyboard on the dial number. Cleaner grouped Settings."
+}
