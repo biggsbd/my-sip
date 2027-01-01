@@ -1,7 +1,7 @@
 {
-  "versionCode": 40,
-  "versionName": "1.0.16",
-  "url": "https://github.com/biggsbd/my-sip/releases/latest/download/my-sip-v1.0.16.apk",
-  "sha256": "667b954c3e26331d6163dd9de6971865c409ff7a281747a507c740452aaac3dd",
-  "notes": "Lower dial pad with smaller bottom buttons, this-month talk time fix, and the server address is no longer shown in the app."
+  "versionCode": 41,
+  "versionName": "1.0.17",
+  "url": "https://github.com/biggsbd/my-sip/releases/latest/download/my-sip-v1.0.17.apk",
+  "sha256": "f57b586ff51c1353c6fd3c90b82d7de6b7e211722616ebebe76d9fb7e2f0fe8d",
+  "notes": "New design for Dial, Contacts, Account and Settings, full-width dial pad, call details panel, and a nicer update popup."
 }
