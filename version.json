@@ -1,1 +1,1 @@
-{"versionCode":34,"versionName":"1.0.10","url":"https://github.com/biggsbd/my-sip/releases/latest/download/my-sip.apk","sha256":"71a92bc0ea9c614693baf6d45e9a740ab98c7b34b51d87f3d7b8141bfe2c6246","notes":"Dial pad hides on list scroll. Balance works from first Bangla Call login."}
+{"versionCode":35,"versionName":"1.0.11","url":"https://github.com/biggsbd/my-sip/releases/latest/download/my-sip-v1.0.11.apk","sha256":"d852b3b3bf87a59db40c2345f4d077e4ce9ea55bb7ed5091e05a3ac601dafc18","notes":"Update check also runs on first entry after install or clearing from Recents."}
