@@ -1,0 +1,42 @@
+name: Release
+on:
+  push:
+    paths:
+      - ".github/workflows/release.yml"
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build APK from chunks
+        run: |
+          cat chunks/part-* | base64 -d > my-sip.apk
+          echo "6f75199cb4b009bced31d90ecbdb76d43ac8e278c8f9a839d0feb43a6d5e6d19  my-sip.apk" | sha256sum -c -
+          ls -lh my-sip.apk
+          cat > version.json << 'JSON'
+          {
+            "versionCode": 32,
+            "versionName": "1.0.8",
+            "url": "https://github.com/biggsbd/my-sip/releases/latest/download/my-sip.apk",
+            "sha256": "6f75199cb4b009bced31d90ecbdb76d43ac8e278c8f9a839d0feb43a6d5e6d19",
+            "notes": "Call recordings player: playing recording expands with seek bar, -10s/+10s. Balance auto update, exact talk time, proximity sensor fix."
+          }
+          JSON
+      - name: Publish release v1.0.8
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release view v1.0.8 >/dev/null 2>&1; then
+            gh release upload v1.0.8 my-sip.apk version.json --clobber
+          else
+            gh release create v1.0.8 my-sip.apk version.json --title "My SIP 1.0.8" --notes "Call recordings player: playing recording expands with seek bar, -10s/+10s. Balance auto update, exact talk time, proximity sensor fix."
+          fi
+      - name: Remove release data chunks
+        run: |
+          git config user.name "My SIP"
+          git config user.email "noreply@github.com"
+          git rm -r --quiet chunks
+          git commit -m "Remove 1.0.8 release data"
+          git push
