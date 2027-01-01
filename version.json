@@ -1,7 +1,7 @@
 {
-  "versionCode": 45,
-  "versionName": "1.0.21",
-  "url": "https://github.com/biggsbd/my-sip/releases/latest/download/my-sip-v1.0.21.apk",
-  "sha256": "93ee6f22831a8da9731fbbb471784164b74af69ca9c5273c0a156599a01ce8b4",
-  "notes": "Account stats now come from online records. My number at the top, tap to copy. Cleaner Account page and smoother call details sheet."
+  "versionCode": 46,
+  "versionName": "1.0.22",
+  "url": "https://github.com/biggsbd/my-sip/releases/latest/download/my-sip-v1.0.22.apk",
+  "sha256": "e62df54e1ee028a519ab60191f47b7fbfdaf3819569304e92fb7b833759d1131",
+  "notes": "Fixed Account talk and cost stats. Refresh button on Account. No keyboard on the dial number. Cleaner grouped Settings."
 }
