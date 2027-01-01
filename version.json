@@ -1,7 +1,1 @@
-{
-  "versionCode": 32,
-  "versionName": "1.0.8",
-  "url": "https://github.com/biggsbd/my-sip/releases/latest/download/my-sip.apk",
-  "sha256": "6f75199cb4b009bced31d90ecbdb76d43ac8e278c8f9a839d0feb43a6d5e6d19",
-  "notes": "Call recordings player: playing recording expands with seek bar, -10s/+10s. Balance auto update, exact talk time, proximity sensor fix."
-}
+{"notes":"Update check every time you re-enter the app, no waiting and no button needed. Call recordings player with seek bar.","sha256":"0fa7e3e7be808726d81e02475fa7f37c92ddcbd7a63f994e0d8c04935f295b7d","url":"https://github.com/biggsbd/my-sip/releases/latest/download/my-sip.apk","versionCode":33,"versionName":"1.0.9"}
