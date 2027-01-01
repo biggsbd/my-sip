@@ -1,7 +1,7 @@
 {
-  "versionCode": 41,
-  "versionName": "1.0.17",
-  "url": "https://github.com/biggsbd/my-sip/releases/latest/download/my-sip-v1.0.17.apk",
-  "sha256": "f57b586ff51c1353c6fd3c90b82d7de6b7e211722616ebebe76d9fb7e2f0fe8d",
-  "notes": "New design for Dial, Contacts, Account and Settings, full-width dial pad, call details panel, and a nicer update popup."
+  "versionCode": 42,
+  "versionName": "1.0.18",
+  "url": "https://github.com/biggsbd/my-sip/releases/latest/download/my-sip-v1.0.18.apk",
+  "sha256": "7813d350988032761f938bd8d0476b3a949135217e9f62a24b9e12b1304040b2",
+  "notes": "Slide to answer or reject, connected tick, call details sheet animation, round key press, settings cleanup."
 }
