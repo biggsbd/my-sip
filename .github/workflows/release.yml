@@ -25,7 +25,7 @@ jobs:
           shutil.copyfile("my-sip.apk", apk_name)
           open("apk-name.txt", "w").write(apk_name)
           open("release-tag.txt", "w").write("v" + rel["versionName"])
-          open("release-title.txt", "w").write("My SIP " + rel["versionName"])
+          open("release-title.txt", "w").write("My DipSIP " + rel["versionName"])
           open("release-notes.txt", "w").write(rel["notes"])
           print("OK", rel["versionName"], len(data), digest, apk_name)
           PY
@@ -43,7 +43,7 @@ jobs:
           fi
       - name: Publish version.json and remove release data
         run: |
-          git config user.name "My SIP"
+          git config user.name "My DipSIP"
           git config user.email "noreply@github.com"
           git rm -r --quiet chunks
           git rm --quiet release.json release-trigger.txt
