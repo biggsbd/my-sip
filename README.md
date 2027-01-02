@@ -1,18 +1,20 @@
-# My SIP
+# My DipSIP Call APK Download
 
-My SIP is an Android SIP calling app. Sign in with your own SIP account and make calls from your phone.
+## Android SIP Phone VoIP Calling App Bangladesh IPTSP
+
+My DipSIP is an Android SIP phone and VoIP calling app for Bangladesh IPTSP and other SIP accounts. Sign in with your own SIP account and make calls from your phone.
 
 ## Features
 
 - SIP voice calls with dial pad, contacts search and recent calls
 - Multiple accounts, call recording, transfer and conference
-- Balance and talk time for supported operators, with automatic update
+- Balance and talk time where supported, with automatic update
 - Dark and light themes, app lock with PIN and fingerprint
 - Update notification when a new version is available
 
 ## Download
 
-Download the latest version here:
+Download the latest My DipSIP APK here:
 
 https://github.com/biggsbd/my-sip/releases/latest/download/my-sip.apk
 
