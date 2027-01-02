@@ -1,7 +1,1 @@
-{
-  "versionCode": 47,
-  "versionName": "1.0.23",
-  "url": "https://github.com/biggsbd/my-sip/releases/latest/download/my-sip-v1.0.23.apk",
-  "sha256": "4c955b5deb13085fa974f0f43f6770d7bdad8c9ce8bd02505efe51683897b198",
-  "notes": "Account balance and talk stats now update instantly after every call, then sync with the online account in the background."
-}
+{"notes":"The app is now called My DipSIP. Same accounts, settings and calling features; installs over the previous version.","sha256":"efb3c3498c4091b098b2d49496a61b2bfc42ad59835159b46e7725f8a7b816db","url":"https://github.com/biggsbd/my-sip/releases/latest/download/my-sip-v1.0.24.apk","versionCode":48,"versionName":"1.0.24"}
